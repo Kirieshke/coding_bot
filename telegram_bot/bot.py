@@ -1,5 +1,5 @@
 class BotConfig:
-        TOKEN = "7629626246:AAHjHLHKxnJ3PKjjNuNGLZnP3n9j87Gsh2s"
+        TOKEN = ""
         CREATOR_CHAT_ID = 491811117
 
 import telebot
